@@ -1,6 +1,6 @@
 Because I received multiple questions regarding PUSH support for UWPX I've decided to create this page to clarify  the current state of PUSH:
 
-### First of all PUSH is currently not working!
+### First of all: PUSH is currently not working!
 
 ## How do PUSH notifications work on UWP?
 There are three types of push channels that can be used to send notifications to an UWP app:
