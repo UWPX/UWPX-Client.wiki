@@ -13,7 +13,7 @@ To send PUSH via the [Primary Channels](https://docs.microsoft.com/en-us/uwp/api
 [Secondary tile channels](https://docs.microsoft.com/en-us/uwp/api/windows.networking.pushnotifications.pushnotificationchannelmanagerforuser#Methods_) are also no option because they are only for updating the App tile.
 
 [Alternate channels](https://docs.microsoft.com/en-us/uwp/api/windows.networking.pushnotifications.pushnotificationchannelmanagerforuser#Methods_) are probably the way to go. They allow an **EXTERNAL** server in combination with [XEP-0357: Push Notifications](https://xmpp.org/extensions/xep-0357.html) to send PUSH messages to the App.
-The client side is in place, but the server side is still far from being done. [KingKili](https://github.com/KingKili) started working on the [UWPX-Push-Server](https://github.com/UWPX/UWPX-Push-Server) but unfortunately he currently has not enough spare time to work on it any more.
+The [client side](https://github.com/UWPX/UWPX-Client/tree/Push-Support) is in place, but the [server side](https://github.com/UWPX/UWPX-Push-Server) is still far from being done. [KingKili](https://github.com/KingKili) started working on the [UWPX-Push-Server](https://github.com/UWPX/UWPX-Push-Server) but unfortunately he currently has not enough spare time to work on it any more.
 
 ## Will Microsoft be able to read my PUSH messages?
 Well, we plan to encrypt the messages that get send from the PUSH server to the client App if the Microsoft PUSH policy allows it, else we plane to send just generic messages like "Somebody send you a message!" so you then have to open the App to view the actual new message.
@@ -23,5 +23,3 @@ Don't know it depends on when the PUSH server is done.
 
 ## Will it be possible to use my "own" PUSH server?
 Yes, definitely, you will be able to clone the repo over on [UWPX-Push-Server](https://github.com/UWPX/UWPX-Push-Server) and tell the App to use your own instance.
-
-## Privacy regards:
